@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>The PDB · 09 Dec 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The PDB">
+<meta property="og:title" content="PDB · 09 Dec 2026 — AI-found cryptographic weaknesses prompt NSA migration call and talk of research curbs">
+<meta property="og:description" content="Today's brief: Technology">
+<meta property="og:url" content="https://thepdb.news/OnDemand/2026-12-09-od-AI_Quantum_Crypto_Warning.html">
+<meta property="og:image" content="https://thepdb.news/Assets/Images/pdb-og-rose.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The PDB — Your Personal Daily Brief">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@thepdb">
+<meta name="twitter:title" content="PDB · 09 Dec 2026 — AI-found cryptographic weaknesses prompt NSA migration call and talk of research curbs">
+<meta name="twitter:description" content="Today's brief: Technology">
+<meta name="twitter:image" content="https://thepdb.news/Assets/Images/pdb-og-rose.png">
+<meta name="twitter:image:alt" content="The PDB — Your Personal Daily Brief">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* ============================================================
+   THE PDB — CANONICAL STYLESHEET v2.0 (01 Nov 2026)
+   Governs: Daily PDB and On-Demand (OD) reports.
+   Authority: SOP Draft 0.8, Section 6; PDB Style Spec v2.0.
+   LOCKED: copy verbatim into every edition. Do not edit per run.
+   ============================================================ */
+:root {
+  --page-bg:        #F5F4F0;
+  --content-bg:     #FFFFFF;
+  --content-radius: 6px;
+  --content-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  --max-width:      760px;
+  --masthead-bg:    #1A2744;
+  --masthead-fg:    #FFFFFF;
+  --accent-gold:    #C8A84B;
+  --heading-fg:     #1A2744;
+  --heading-rule:   #1A2744;
+  --body-fg:        #1A1A1A;
+  --meta-fg:        #555555;
+  --secondary-fg:   #AAAAAA;
+  --divider:        #DDDDDD;
+  --card-border:    #E0DDD6;
+  --banner-bg:      #1A2744;
+  --banner-fg:      #FFFFFF;
+  --balance-bg:     #F0EDE6;
+  --iw-bg:          #FFF8E8;
+  --otr-bg:         #F5F0E8;
+  --trend:          #B06010;
+  --gaps-fg:        #8B0000;
+  /* Source group colors (SOP Table 4) */
+  --lc:  #1A5FBF;
+  --ctr: #2A7A3A;
+  --rc:  #B03020;
+  --int: #5A3A8A;
+  --ps:  #5A5850;
+  --link-fg:        #1A5FBF;
+  --link-hover:     #0D3D8A;
+  --font-display:   'Playfair Display', 'Georgia', serif;
+  --font-body:      'Source Serif 4', 'Georgia', 'Times New Roman', serif;
+  --font-ui:        'Inter', 'Helvetica Neue', 'Arial', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page-bg: #111318; --content-bg: #1C2030; --content-shadow: 0 2px 12px rgba(0,0,0,0.4);
+    --masthead-bg: #0D1526; --banner-bg: #0D1526; --body-fg: #E8E6E0; --meta-fg: #9A9890;
+    --secondary-fg: #8A8880; --divider: #2E3040; --card-border: #2E3040;
+    --balance-bg: #1E1C14; --iw-bg: #1E1A0C; --otr-bg: #201A12; --trend: #C87020;
+    --heading-fg: #C8D0E8; --heading-rule: #3A4060; --link-fg: #6FA0E8; --link-hover: #9CBEF0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --page-bg: #111318; --content-bg: #1C2030; --content-shadow: 0 2px 12px rgba(0,0,0,0.4);
+  --masthead-bg: #0D1526; --banner-bg: #0D1526; --body-fg: #E8E6E0; --meta-fg: #9A9890;
+  --secondary-fg: #8A8880; --divider: #2E3040; --card-border: #2E3040;
+  --balance-bg: #1E1C14; --iw-bg: #1E1A0C; --otr-bg: #201A12; --trend: #C87020;
+  --heading-fg: #C8D0E8; --heading-rule: #3A4060; --link-fg: #6FA0E8; --link-hover: #9CBEF0;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--page-bg); color: var(--body-fg); font-family: var(--font-body); font-size: 15px; line-height: 1.65; padding: 24px 16px; }
+a { color: var(--link-fg); text-decoration: none; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
+.pdb-page { max-width: var(--max-width); margin-inline: auto; background: var(--content-bg); border-radius: var(--content-radius); box-shadow: var(--content-shadow); overflow: hidden; }
+
+/* ── MASTHEAD (locked) ── */
+.pdb-masthead { background: var(--masthead-bg); padding: 32px 24px 24px; text-align: center; }
+.pdb-masthead__eyebrow { font-family: var(--font-ui); font-size: 11px; font-weight: 600; color: var(--accent-gold); text-transform: uppercase; letter-spacing: 0.2em; margin: 0 0 10px; }
+.pdb-masthead__title { font-family: var(--font-display); font-size: clamp(36px, 8vw, 56px); font-weight: 900; color: var(--masthead-fg); margin: 0; line-height: 1.1; }
+.pdb-masthead__rule { border: none; border-top: 2px solid var(--accent-gold); margin: 10px 0; }
+.pdb-masthead__sub { font-family: var(--font-ui); font-size: 11px; font-weight: 600; color: var(--accent-gold); letter-spacing: 0.15em; text-transform: uppercase; margin: 0 0 6px; }
+.pdb-masthead__meta { font-family: var(--font-ui); font-size: 13px; color: var(--secondary-fg); margin: 0; }            /* PDB: date · reports · window */
+.pdb-masthead__odtitle { font-family: var(--font-ui); font-size: 14px; font-weight: 700; color: var(--accent-gold); text-transform: uppercase; letter-spacing: 0.08em; margin: 12px 0 8px; text-wrap: balance; } /* OD only */
+.pdb-masthead__date { font-family: var(--font-ui); font-size: 13px; color: var(--secondary-fg); margin: 0; }            /* OD only */
+.pdb-masthead__window { font-family: var(--font-ui); font-size: 11px; color: var(--secondary-fg); margin: 2px 0 0; }     /* OD only */
+
+/* ── TOPICS BANNER (locked) ── */
+.pdb-banner { background: var(--banner-bg); padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 4px 0; align-items: center; }
+.pdb-banner__link { font-family: var(--font-ui); font-size: 11px; font-weight: 600; color: var(--banner-fg); text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; padding: 2px 4px; text-decoration: none; }
+.pdb-banner__link:hover { color: var(--accent-gold); text-decoration: none; }
+.pdb-banner__link--otr { color: var(--accent-gold); font-weight: 700; }
+.pdb-banner__link--active { color: var(--accent-gold); text-decoration: underline; }
+.pdb-banner__sep { font-family: var(--font-ui); font-size: 11px; color: rgba(255,255,255,0.3); padding: 0 2px; user-select: none; }
+
+.pdb-content { padding: 24px 24px 0; }
+
+/* ── BALANCE AND SOURCE INTEGRITY BOX (locked text: SOP Figure 1) ── */
+.pdb-balance { background: var(--balance-bg); border-left: 4px solid var(--accent-gold); padding: 16px 20px; margin: 0 0 24px; border-radius: 0 4px 4px 0; }
+.pdb-balance__heading { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--heading-fg); text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 8px; }
+.pdb-balance__body { font-family: var(--font-body); font-size: 13px; color: var(--body-fg); line-height: 1.6; margin: 0; }
+.pdb-balance__legend { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.pdb-balance__swatch { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-ui); font-size: 11px; color: var(--meta-fg); }
+.pdb-balance__dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.pdb-balance__dot--lc { background: #1A5FBF; } .pdb-balance__dot--ctr { background: #2A7A3A; } .pdb-balance__dot--rc { background: #B03020; }
+.pdb-balance__dot--int { background: #5A3A8A; } .pdb-balance__dot--ps { background: #5A5850; }
+.pdb-balance__dot--reg { background: transparent; border: 2px dashed #5A3A8A; }
+
+/* ── SECTION HEADINGS ── */
+.pdb-section-heading { font-family: var(--font-ui); font-size: 14px; font-weight: 700; color: var(--heading-fg); text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 2px solid var(--heading-rule); padding-bottom: 6px; margin: 0 0 14px; }
+.pdb-section-head { font-family: var(--font-ui); font-size: 13px; font-weight: 700; color: var(--heading-fg); border-bottom: 2px solid var(--heading-rule); padding-bottom: 6px; margin: 0 0 14px; } /* OD: above the card */
+
+/* ── INDICATIONS AND WARNING ── */
+.pdb-iw { background: var(--iw-bg); border-left: 4px solid var(--accent-gold); padding: 16px 20px; margin: 0 0 24px; border-radius: 0 4px 4px 0; }
+.pdb-iw__item { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px dashed var(--divider); }
+.pdb-iw__item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.pdb-iw__label { font-family: var(--font-ui); font-size: 10px; font-weight: 700; color: var(--meta-fg); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 3px; }
+.pdb-iw__title { font-family: var(--font-ui); font-size: 13px; font-weight: 700; color: var(--heading-fg); margin: 0 0 6px; }
+.pdb-iw__body { font-family: var(--font-body); font-size: 13px; color: var(--body-fg); line-height: 1.6; margin: 0 0 6px; }
+.pdb-iw__indicator { font-family: var(--font-body); font-size: 13px; color: var(--body-fg); line-height: 1.6; margin: 0 0 8px; }
+.pdb-iw__indicator strong, .pdb-report__assessment strong { font-weight: 700; }
+.pdb-none { font-family: var(--font-body); font-size: 13px; color: var(--meta-fg); font-style: italic; margin: 0; }
+
+/* ── ON THE RISE ── */
+.pdb-otr { background: var(--otr-bg); border-left: 4px solid var(--trend); border-radius: 4px; padding: 16px 20px; margin: 0 0 24px; }
+.pdb-otr__eyebrow { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--trend); letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 4px; }
+.pdb-otr__heading { font-family: var(--font-ui); font-size: 14px; font-weight: 700; color: var(--heading-fg); border-bottom: 2px solid var(--heading-rule); padding-bottom: 6px; margin: 0 0 14px; }
+.pdb-otr__item { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px dashed var(--divider); }
+.pdb-otr__item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.pdb-otr__title { font-family: var(--font-ui); font-size: 14px; font-weight: 700; color: var(--heading-fg); margin: 0 0 4px; }
+.pdb-otr__velocity { font-family: var(--font-ui); font-size: 11px; color: var(--trend); font-style: italic; margin: 0 0 8px; }
+.pdb-otr__body { font-family: var(--font-body); font-size: 14px; color: var(--body-fg); line-height: 1.65; margin: 0 0 8px; }
+
+/* ── TRENDING FLAG (locked) ── */
+.trending-flag { display: inline-block; background-color: var(--trend); color: #FFFFFF; font-family: var(--font-ui); font-size: 10px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; border-radius: 3px; padding: 2px 6px; margin-left: 8px; vertical-align: middle; }
+
+/* ── TOPIC REPORTS ──
+   PDB: .pdb-topic (open block, divider between topics)
+   OD:  .pdb-topic.pdb-topic--card (bordered card beneath .pdb-section-head) */
+.pdb-topic { padding-bottom: 24px; border-bottom: 1px solid var(--divider); }
+.pdb-topic + .pdb-topic { padding-top: 20px; }
+.pdb-topic:last-of-type { border-bottom: none; }
+.pdb-topic--card { background: var(--content-bg); border: 1px solid var(--card-border); border-radius: 6px; padding: 22px 24px; margin: 0 0 20px; }
+.pdb-topic--card:last-of-type { border-bottom: 1px solid var(--card-border); }
+.pdb-topic__eyebrow { font-family: var(--font-ui); font-size: 10px; font-weight: 700; color: var(--meta-fg); text-transform: uppercase; letter-spacing: 0.1em; margin: 0 0 2px; }
+.pdb-topic--card .pdb-topic__eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; margin: 0 0 4px; }
+.pdb-topic__heading { font-family: var(--font-ui); font-size: 14px; font-weight: 700; color: var(--heading-fg); text-transform: uppercase; letter-spacing: 0.05em; border-bottom: 2px solid var(--heading-rule); padding-bottom: 6px; margin: 0 0 14px; }
+.pdb-topic__rule { border: none; border-top: 1px solid var(--accent-gold); margin: 8px 0 16px; }
+
+.pdb-report__subject { font-family: var(--font-ui); font-size: 18px; font-weight: 700; color: var(--heading-fg); margin: 0 0 6px; line-height: 1.3; text-wrap: balance; }
+.pdb-report__label { font-family: var(--font-ui); font-size: 10px; font-weight: 700; color: var(--heading-fg); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 4px; }
+.pdb-report__label--change { color: var(--ps); }
+.pdb-report__bluf { font-family: var(--font-body); font-size: 15px; font-style: italic; color: var(--body-fg); margin: 0 0 14px; line-height: 1.6; }
+.pdb-report__text { font-family: var(--font-body); font-size: 14px; color: var(--body-fg); margin: 0 0 14px; }
+.pdb-report__facts { margin: 0 0 14px; padding-left: 20px; list-style: disc; font-family: var(--font-body); font-size: 14px; line-height: 1.65; color: var(--body-fg); }
+.pdb-report__facts li { margin-bottom: 5px; }
+.pdb-report__dispute { font-family: var(--font-body); font-size: 14px; line-height: 1.6; color: var(--body-fg); background: rgba(176,48,32,0.04); border-left: 3px solid #B03020; padding: 8px 12px; margin: 0 0 14px; }
+.pdb-report__dispute p { margin: 0 0 8px; }
+.pdb-report__dispute p:last-child { margin-bottom: 0; }
+.pdb-report__dispute em { color: var(--meta-fg); }
+.pdb-report__watch { margin: 0 0 14px; padding: 0; list-style: none; font-family: var(--font-body); font-size: 14px; line-height: 1.65; color: var(--body-fg); }
+.pdb-report__watch li { margin-bottom: 10px; padding-left: 38px; position: relative; }
+.pdb-report__watch li::before { content: "W" attr(data-n); font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--heading-fg); position: absolute; left: 0; top: 2px; }
+.pdb-report__watch-text { display: block; margin-bottom: 4px; }
+.pdb-report__assessment { display: block; font-size: 14px; font-style: normal; color: var(--body-fg); margin-top: 4px; }
+.pdb-report__comment { font-family: var(--font-body); font-size: 14px; color: var(--body-fg); border-left: 3px solid var(--accent-gold); padding: 8px 12px; margin: 0 0 14px; }
+.pdb-report__comment p { margin: 0 0 8px; } .pdb-report__comment p:last-child { margin-bottom: 0; }
+
+/* ── SOURCE TAGS (locked: solid group color, white text, <a> elements) ── */
+.pdb-sources { margin-top: 14px; }
+.pdb-sources__group { margin-bottom: 8px; }
+.pdb-sources__group-label { font-family: var(--font-ui); font-size: 10px; font-weight: 700; color: var(--meta-fg); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 4px; }
+.pdb-sources__tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.pdb-sources__tags--inline { margin-top: 2px; }
+.pdb-tag { display: inline-block; font-family: var(--font-ui); font-size: 11px; font-weight: 600; border-radius: 4px; padding: 2px 8px; color: #FFFFFF; border: 2px solid transparent; text-decoration: none; line-height: 1.4; }
+.pdb-tag:hover { color: #FFFFFF; text-decoration: underline; }
+.pdb-tag__desc { font-weight: 400; opacity: 0.85; }
+.pdb-tag--lc  { background: var(--lc);  border-color: var(--lc); }
+.pdb-tag--ctr { background: var(--ctr); border-color: var(--ctr); }
+.pdb-tag--rc  { background: var(--rc);  border-color: var(--rc); }
+.pdb-tag--int { background: var(--int); border-color: var(--int); }
+.pdb-tag--reg { background: var(--int); border-color: #FFFFFF; border-style: dashed; outline: 1px solid var(--int); }
+.pdb-tag--ps  { background: var(--ps);  border-color: var(--ps); }
+
+/* ── COVERAGE GAPS (locked heading color) ── */
+.pdb-gaps { margin-top: 12px; background: rgba(139,0,0,0.04); border-left: 3px solid #8B0000; border-radius: 3px; padding: 10px 14px; }
+.pdb-gaps__heading { font-family: var(--font-ui); font-size: 10px; font-weight: 700; color: var(--gaps-fg); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 4px; }
+.pdb-gaps__body { font-family: var(--font-body); font-size: 12px; color: var(--meta-fg); margin: 0; }
+
+/* ── FOLLOW UP / RESPONSES TO YOUR QUESTIONS (PDB only) ── */
+.pdb-followup { border-top: 1px solid var(--divider); padding: 24px 0; }
+.pdb-followup__item { margin-bottom: 16px; }
+.pdb-followup__item:last-child { margin-bottom: 0; }
+.pdb-followup__number { font-family: var(--font-ui); font-size: 11px; font-weight: 700; color: var(--heading-fg); margin: 0 0 2px; }
+.pdb-followup__text { font-family: var(--font-body); font-size: 14px; color: var(--body-fg); margin: 0 0 4px; }
+.pdb-badge { display: inline-block; font-family: var(--font-ui); font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 1px 6px; border-radius: 3px; }
+.pdb-badge--open   { color: var(--ctr); border: 1px solid var(--ctr); }
+.pdb-badge--closed { color: var(--ps);  border: 1px solid var(--ps); }
+.pdb-badge--alert  { color: #8B0000;    border: 1px solid #8B0000; }
+.pdb-badge--action { color: var(--trend); border: 1px solid var(--trend); }
+
+/* ── FOOTER ── */
+.pdb-footer { padding: 16px 24px; border-top: 1px solid var(--divider); }
+.pdb-footer__text { font-family: var(--font-ui); font-size: 11px; color: var(--secondary-fg); text-align: center; margin: 0; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 500px) {
+  body { padding: 0; }
+  .pdb-page { border-radius: 0; box-shadow: none; }
+  .pdb-masthead, .pdb-content, .pdb-banner, .pdb-footer { padding-inline: 16px; }
+  .pdb-topic--card { padding: 18px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<main class="pdb-page" role="main">
+
+  <header class="pdb-masthead">
+    <p class="pdb-masthead__eyebrow">★ ★ ★ · Open Source Intelligence · ★ ★ ★</p>
+    <h1 class="pdb-masthead__title">THE PDB</h1>
+    <hr class="pdb-masthead__rule" aria-hidden="true">
+    <p class="pdb-masthead__sub">Your Personal Daily Brief</p>
+    <p class="pdb-masthead__odtitle">On-Demand Report: AI, Quantum and the Encryption Warning</p>
+    <p class="pdb-masthead__date">09 Dec 2026</p>
+    <p class="pdb-masthead__window">1 report · Collection window: 30 Nov–09 Dec</p>
+  </header>
+
+  <nav class="pdb-banner" aria-label="Report sections">
+    <a class="pdb-banner__link pdb-banner__link--active" href="#topic-4">Technology</a>
+  </nav>
+
+  <div class="pdb-content">
+
+    <aside class="pdb-balance" aria-label="Balance and source integrity statement">
+      <p class="pdb-balance__heading">How We Ensure Balance and Source Integrity</p>
+      <p class="pdb-balance__body">This brief draws from a curated registry of over 300 news and information sources including national and international news outlets rated for editorial bias and factual reliability by independent third-party assessors. Each report includes sources from across the editorial spectrum — left, center, and right — and includes primary-source materials where available. Sources are selected for relevance and reliability, not conformity with any particular narrative or perspective. Gaps in coverage are noted when a spectrum segment did not report on the selected story. All sources are open-access; no paywalled content is accessed or reproduced.</p>
+      <div class="pdb-balance__legend">
+        <span class="pdb-balance__swatch"><span class="pdb-balance__dot pdb-balance__dot--lc"></span>Left / Left-Center</span>
+        <span class="pdb-balance__swatch"><span class="pdb-balance__dot pdb-balance__dot--ctr"></span>Center</span>
+        <span class="pdb-balance__swatch"><span class="pdb-balance__dot pdb-balance__dot--rc"></span>Right / Right-Center</span>
+        <span class="pdb-balance__swatch"><span class="pdb-balance__dot pdb-balance__dot--int"></span>International</span>
+        <span class="pdb-balance__swatch"><span class="pdb-balance__dot pdb-balance__dot--ps"></span>Primary Source</span>
+      </div>
+    </aside>
+
+    <h2 class="pdb-section-head">Topic 4 — Technology &amp; Science</h2>
+
+    <article class="pdb-topic pdb-topic--card" id="topic-4" aria-label="Topic 4: Technology and Science">
+      <p class="pdb-topic__eyebrow">Technology &amp; Science · On-Demand · PIR 4.5 · PIR 4.1</p>
+      <p class="pdb-report__subject">AI-found cryptographic weaknesses prompt NSA migration call and talk of research curbs</p>
+      <hr class="pdb-topic__rule">
+
+      <p class="pdb-report__label">BLUF</p>
+      <p class="pdb-report__bluf">Eight U.S. technology firms, Microsoft and Anthropic among them, backed the NSA’s 02 Dec call for national security systems to move immediately to post-quantum cryptography. The warning refers to undisclosed weaknesses in cryptography now in use, found while testing unreleased Anthropic and OpenAI models. Officials see no immediate, widespread threat, and the NSA is weighing limits on such research.</p>
+
+      <p class="pdb-report__label">Key Facts</p>
+      <ul class="pdb-report__facts">
+        <li><strong>The order.</strong> The NSA tells owners, operators and vendors of national security systems to adopt its CNSA 2.0 algorithm suite, inventory quantum-vulnerable dependencies, put quantum-resistant firmware signatures first and write the requirements into purchases. It sets no deadline beyond acting now (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>).</li>
+        <li><strong>The stated threat.</strong> The NSA says “frontier SI companies” disclosed discoveries affecting some cryptography in use and calls them, with quantum computing, a significant threat. SI, for super intelligence, is the administration’s term for AI (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>; <a href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense</a>).</li>
+        <li><strong>The reassurance.</strong> A same-day statement by the National Cyber Director’s office (ONCD), the NSA and CISA finds “no immediate and widespread threat” but expects criminals and adversaries to adopt these capabilities and calls for upgrades without delay (<a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener noreferrer">ONCD, NSA, CISA</a>; <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" target="_blank" rel="noopener noreferrer">The Register</a>).</li>
+        <li><strong>The finders.</strong> On 05 Dec, Anthropic and OpenAI said their researchers separately found the weaknesses while testing unreleased models. The flaws lie in long-standing mathematics, do not touch NIST’s post-quantum standards and are unrelated to Anthropic’s 30 Nov lattice papers (<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic–OpenAI</a>). <strong>Clarification:</strong> the 03 Dec brief cited a report linking those papers to the warning.</li>
+        <li><strong>What is withheld.</strong> The firms restricted access, will not publish methods or discovery timelines, and plan to move their own systems to post-quantum cryptography in the first half of 2027. The Financial Times reported the flaws do not affect RSA (<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic–OpenAI</a>; <a href="https://www.devdiscourse.com/article/international/4016232-nsa-and-big-tech-sound-alarm-over-ai-threat-to-encryption" target="_blank" rel="noopener noreferrer">Reuters</a>).</li>
+        <li><strong>The lattice papers.</strong> Anthropic’s 30 Nov papers describe a quantum algorithm against the math beneath ML-KEM and ML-DSA that beats earlier methods only at key sizes far beyond those deployed. Britain’s NCSC calls it significant theory, not a threat to those standards (<a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf" target="_blank" rel="noopener noreferrer">NCSC</a>; <a href="https://www.theepochtimes.com/tech/did-ai-break-the-internet-tech-companies-urge-shift-to-post-quantum-encryption-6132604" target="_blank" rel="noopener noreferrer">Epoch Times</a>).</li>
+        <li><strong>Industry.</strong> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle urged migration to NIST’s post-quantum algorithms “as soon as possible,” naming no date. Cloudflare moved its full post-quantum target to 2027 from 2029 (<a href="https://aljazeera.com/amp/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener noreferrer">Al Jazeera</a>; <a href="https://www.kbtx.com/2026/12/03/tech-companies-back-us-call-upgrade-encryption-systems-cybersecurity-fears-mount/" target="_blank" rel="noopener noreferrer">AP</a>; <a href="https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency" target="_blank" rel="noopener noreferrer">WLOS</a>).</li>
+        <li><strong>Research pause.</strong> Reuters’ sources say Google halted AI cryptography research in November and OpenAI paused, all at NSA request; one says Anthropic has held since October. The NSA is weighing clearances, a first look at findings and limits on commercial users (<a href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515" target="_blank" rel="noopener noreferrer">Reuters</a>).</li>
+        <li><strong>Private talks.</strong> Axios reports the labs have told the NSA and the Center for AI Standards and Innovation since summer that their progress on encryption math was outrunning expectations, and that they believe more computing power could plausibly let them break encryption (<a href="https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener noreferrer">Axios</a>).</li>
+        <li><strong>Markets.</strong> Bitcoin fell to a two-year low on 03 Dec. CrowdStrike and Palo Alto Networks shares rose more than 13 percent and quantum-computing firm IonQ more than 20 percent (<a href="https://www.devdiscourse.com/article/international/4016232-nsa-and-big-tech-sound-alarm-over-ai-threat-to-encryption" target="_blank" rel="noopener noreferrer">Reuters</a>).</li>
+        <li><strong>Allies.</strong> London sees “no imminent risk” to everyday encryption and keeps 2031 for high-priority migration. The European Commission shares the concern and targets protection of high-risk systems by end-2030. Xinhua reported the warning (<a href="https://www.kbtx.com/2026/12/03/tech-companies-back-us-call-upgrade-encryption-systems-cybersecurity-fears-mount/" target="_blank" rel="noopener noreferrer">AP</a>; <a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf" target="_blank" rel="noopener noreferrer">NCSC</a>; <a href="https://www.news.cn/20261203/a15fc16cab974dc6bd338b5ee5984ecc/c.html" target="_blank" rel="noopener noreferrer">Xinhua</a>).</li>
+      </ul>
+
+      <p class="pdb-report__label">Points of Dispute</p>
+      <div class="pdb-report__dispute">
+        <p><strong>How serious the threat is.</strong> <em>The NSA</em> calls it significant; <em>ONCD, the NSA and CISA</em> jointly see no immediate, widespread threat (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>; <a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener noreferrer">ONCD</a>). <em>Cloudflare chief executive Matthew Prince</em> said anything using RSA or elliptic curves should be treated as affected, later deleted a post and wrote, “We’re not doomed” (<a href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense</a>; <a href="https://www.devdiscourse.com/article/international/4016232-nsa-and-big-tech-sound-alarm-over-ai-threat-to-encryption" target="_blank" rel="noopener noreferrer">Reuters</a>). <em>Rob Joyce</em>, a former head of NSA cybersecurity, says RSA is not broken, elliptic-curve cryptography remains solid and the call is strategic, not a tactical emergency (<a href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense</a>). <em>Chris Krebs</em>, a former CISA director, says encryption is not broken but AI is speeding the search for weaknesses (<a href="https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency" target="_blank" rel="noopener noreferrer">WLOS</a>). <em>UC San Diego cryptographer Daniele Micciancio</em> says the unusually urgent tone may point to concrete concerns (<a href="https://aljazeera.com/amp/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener noreferrer">Al Jazeera</a>). Publication of the weaknesses would settle it; the finders and the government are withholding them.</p>
+        <p><strong>What prompted the warning.</strong> <em>The South China Morning Post</em> reports that a misread paper and the speculation that followed helped drive the bitcoin selloff and the NSA’s call (<a href="https://scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe" target="_blank" rel="noopener noreferrer">SCMP</a>). <em>Anthropic and OpenAI</em> say the government referred to their separately reported findings, not the lattice papers (<a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic–OpenAI</a>), and <em>Axios</em> reports private talks dating to summer (<a href="https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener noreferrer">Axios</a>). The companies’ statement establishes which findings the government cited; it does not say what they are.</p>
+        <p><strong>Whether to restrict the research.</strong> <em>The NSA</em> is weighing clearances and first-look review, Reuters’ sources say; <em>Director of National Intelligence Jay Clayton</em> calls cooperation between the companies and the government essential (<a href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515" target="_blank" rel="noopener noreferrer">Reuters</a>; <a href="https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener noreferrer">Axios</a>). <em>Independent security expert Christopher Soghoian</em> says foreign firms will continue the work: “There is no way to maintain a monopoly over math.” <em>Anthropic and OpenAI</em> say limits on their models will not stop other nations’ discoveries, and researchers have voiced frustration at the pause (<a href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515" target="_blank" rel="noopener noreferrer">Reuters</a>). <em>Rep. Thomas Massie</em> (R-Ky.) posted that AI has found, or will find, government backdoors in encryption and that halting disclosure only buys time; he named no affected system (<a href="https://x.com/RepThomasMassie" target="_blank" rel="noopener noreferrer">Massie</a>). No rule has issued, and its enforcing agency is undetermined (<a href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515" target="_blank" rel="noopener noreferrer">Reuters</a>).</p>
+        <p><strong>Whether migration timelines must move.</strong> <em>The NSA</em> says act now; <em>Cloudflare, Anthropic and OpenAI</em> moved their own targets to 2027 (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>; <a href="https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency" target="_blank" rel="noopener noreferrer">WLOS</a>; <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic–OpenAI</a>). <em>The NCSC</em> keeps its timeline (<a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf" target="_blank" rel="noopener noreferrer">NCSC</a>). <em>Ed Tarnowski</em> of the R Street Institute warns against alarmism, notes the guidance is not new and says few vendors can do the work (<a href="https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency" target="_blank" rel="noopener noreferrer">WLOS</a>). <em>University of Surrey lecturer Daniel Gardham</em> says smaller businesses may have until about 2035 (<a href="https://www.kbtx.com/2026/12/03/tech-companies-back-us-call-upgrade-encryption-systems-cybersecurity-fears-mount/" target="_blank" rel="noopener noreferrer">AP</a>). Federal deadlines under Executive Order 14412 have not changed (<a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener noreferrer">NIST</a>).</p>
+      </div>
+
+      <p class="pdb-report__label">Background: Quantum Computing, AI and Cybersecurity</p>
+      <p class="pdb-report__text"><strong>The quantum threat.</strong> Public-key cryptography, chiefly RSA and elliptic curves, secures web connections, software updates, digital signatures and cryptocurrency wallets. A large, error-corrected quantum computer running Shor’s algorithm could break it. Google’s estimate of the machine needed for RSA-2048 fell from a billion physical qubits in 2012 to 20 million in 2019 and under one million, running less than a week, in May 2025 (<a href="https://blog.google/security/tracking-cost-of-quantum-factori/" target="_blank" rel="noopener noreferrer">Google</a>). In March, Google estimated that 256-bit elliptic-curve keys could fall in minutes to fewer than 500,000 physical qubits, and set itself a 2029 migration target (<a href="https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/" target="_blank" rel="noopener noreferrer">Google Research</a>; <a href="https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/" target="_blank" rel="noopener noreferrer">Google</a>). No such machine is publicly known to exist (<a href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense</a>). Experts surveyed by the Global Risk Institute put the chance of one within 10 years at 28 to 49 percent, and within 15 years at 51 to 70 percent (<a href="https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/" target="_blank" rel="noopener noreferrer">GRI</a>).</p>
+      <p class="pdb-report__text"><strong>Why the risk is already present.</strong> An adversary can copy encrypted traffic today and read it once a capable machine exists, so long-lived secrets are exposed now. Executive Order 14412 and the NSA both cite this risk, often called harvest now, decrypt later (<a href="https://www.whitehouse.gov/wp-content/uploads/2026/06/eo-14412.pdf" target="_blank" rel="noopener noreferrer">White House</a>; <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>).</p>
+      <p class="pdb-report__text"><strong>Where AI enters.</strong> AI bears on the problem in three ways. First, it speeds quantum engineering. Google DeepMind’s AlphaQubit 2 decoder reports near-optimal error correction at scale under realistic noise, and Anthropic reported in October that Claude designed quantum circuits with far fewer gates than the best published ones, including 17-fold fewer for elliptic-curve point addition, the core step in quantum attacks on elliptic-curve keys (<a href="https://arxiv.org/html/2512.07737" target="_blank" rel="noopener noreferrer">Google DeepMind</a>; <a href="https://www.anthropic.com/research/designing-efficient-quantum-circuits" target="_blank" rel="noopener noreferrer">Anthropic</a>). Second, AI attacks the mathematics directly, with or without a quantum computer. In July, Anthropic reported that its Mythos Preview model weakened HAWK, a post-quantum signature design, and found a new attack on reduced-round AES (<a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noopener noreferrer">Anthropic</a>); the lattice papers and the December findings followed. Third, AI multiplies ordinary intrusion: the FBI warned in November that agent frameworks automate attacks from reconnaissance to data theft, the subject of the 05 Dec report on agency breaches (<a href="https://www.ic3.gov/csa/2026/261113.pdf" target="_blank" rel="noopener noreferrer">FBI</a>). AI also serves defenders; Cloudflare reports building an AI tool that finds cryptography and its dependencies across its code (<a href="https://blog.cloudflare.com/tag/post-quantum/" target="_blank" rel="noopener noreferrer">Cloudflare</a>).</p>
+      <p class="pdb-report__text"><strong>The defense and its deadlines.</strong> NIST finalized three post-quantum standards, ML-KEM, ML-DSA and SLH-DSA, in 2024 and chose HQC as an alternative key-exchange design (<a href="https://aljazeera.com/amp/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener noreferrer">Al Jazeera</a>; <a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener noreferrer">NIST</a>). NIST’s final transition plan of 27 Oct deprecates quantum-vulnerable algorithms after 2030 and disallows them after 2035, noting that past migrations took over a decade. Under Executive Order 14412, signed 22 Jun, federal high-value systems must adopt post-quantum key establishment by 31 Dec 2030 and signatures by 31 Dec 2031 (<a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener noreferrer">NIST</a>). New national security system purchases must meet CNSA 2.0 from 2027 (<a href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense</a>). Because AI can also probe the new algorithms, the NSA and NCSC both call for cryptographic agility, meaning systems built to swap algorithms as threats change (<a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA</a>; <a href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf" target="_blank" rel="noopener noreferrer">NCSC</a>).</p>
+      <p class="pdb-report__text"><strong>Disclosure:</strong> Anthropic makes the model that produced this report and is a principal subject of it. Anthropic statements are attributed as the company’s account; judgments of seriousness rest on government and independent sources.</p>
+
+      <p class="pdb-report__label">Watch</p>
+      <ol class="pdb-report__watch">
+        <li data-n="4.36">
+          <span class="pdb-report__watch-text">Does the NSA or another agency issue a formal requirement restricting AI-enabled cryptography research, such as clearances or prior review, by 31 Jan 2027?</span>
+          <span class="pdb-report__assessment"><strong>Assessment:</strong> Unlikely (low confidence), based on Reuters’ account of proposals under consideration with mechanism and enforcing agency undetermined.</span>
+        </li>
+        <li data-n="4.37">
+          <span class="pdb-report__watch-text">Do Anthropic, OpenAI or the U.S. government publicly identify the algorithms affected by the reported weaknesses by 31 Mar 2027?</span>
+          <span class="pdb-report__assessment"><strong>Assessment:</strong> Unlikely (moderate confidence), based on the companies’ stated decision to withhold methods and their coordination with the government on what to disclose and when.</span>
+        </li>
+        <li data-n="4.38">
+          <span class="pdb-report__watch-text">Does OMB or the National Cyber Director move any Executive Order 14412 migration deadline earlier than 2030 by 31 Mar 2027?</span>
+          <span class="pdb-report__assessment"><strong>Assessment:</strong> Unlikely (low confidence), based on the 02 Dec joint statement accelerating work under the order without announcing new deadlines.</span>
+        </li>
+      </ol>
+
+      <div class="pdb-sources">
+        <div class="pdb-sources__group">
+          <p class="pdb-sources__group-label">Left / Left-Center</p>
+          <div class="pdb-sources__tags">
+            <a class="pdb-tag pdb-tag--lc" href="https://www.kbtx.com/2026/12/03/tech-companies-back-us-call-upgrade-encryption-systems-cybersecurity-fears-mount/" target="_blank" rel="noopener noreferrer">AP <span class="pdb-tag__desc">· wire service · via KBTX · 03 Dec</span></a>
+            <a class="pdb-tag pdb-tag--lc" href="https://axios.com/2026/12/06/ai-encryption-nsa-slow-down-models" target="_blank" rel="noopener noreferrer">Axios <span class="pdb-tag__desc">· digital outlet · 06 Dec</span></a>
+          </div>
+        </div>
+        <div class="pdb-sources__group">
+          <p class="pdb-sources__group-label">Center</p>
+          <div class="pdb-sources__tags">
+            <a class="pdb-tag pdb-tag--ctr" href="https://www.devdiscourse.com/article/international/4016232-nsa-and-big-tech-sound-alarm-over-ai-threat-to-encryption" target="_blank" rel="noopener noreferrer">Reuters <span class="pdb-tag__desc">· wire service · via Devdiscourse · 03 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ctr" href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515" target="_blank" rel="noopener noreferrer">Reuters <span class="pdb-tag__desc">· wire service · via Korea JoongAng Daily · 06 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ctr" href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" target="_blank" rel="noopener noreferrer">The Register <span class="pdb-tag__desc">· digital outlet · 02 Dec</span></a>
+          </div>
+        </div>
+        <div class="pdb-sources__group">
+          <p class="pdb-sources__group-label">Right / Right-Center</p>
+          <div class="pdb-sources__tags">
+            <a class="pdb-tag pdb-tag--rc" href="https://www.theepochtimes.com/tech/did-ai-break-the-internet-tech-companies-urge-shift-to-post-quantum-encryption-6132604" target="_blank" rel="noopener noreferrer">Epoch Times <span class="pdb-tag__desc">· newspaper · 03 Dec</span></a>
+            <a class="pdb-tag pdb-tag--rc" href="https://wlos.com/news/nation-world/nsa-calls-for-security-upgrades-before-outdated-systems-can-be-exploited-government-information-cloudfare-national-security-agency" target="_blank" rel="noopener noreferrer">WLOS <span class="pdb-tag__desc">· broadcast · National News Desk · 03 Dec</span></a>
+            <a class="pdb-tag pdb-tag--rc" href="https://breakingdefense.com/?p=102363" target="_blank" rel="noopener noreferrer">Breaking Defense <span class="pdb-tag__desc">· digital outlet · 02 Dec</span></a>
+          </div>
+        </div>
+        <div class="pdb-sources__group">
+          <p class="pdb-sources__group-label">International</p>
+          <div class="pdb-sources__tags">
+            <a class="pdb-tag pdb-tag--int" href="https://aljazeera.com/amp/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener noreferrer">Al Jazeera <span class="pdb-tag__desc">· broadcast · 03 Dec</span></a>
+            <a class="pdb-tag pdb-tag--int" href="https://scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe" target="_blank" rel="noopener noreferrer">South China Morning Post <span class="pdb-tag__desc">· newspaper · headline and lede only · 05 Dec</span></a>
+            <a class="pdb-tag pdb-tag--int" href="https://www.news.cn/20261203/a15fc16cab974dc6bd338b5ee5984ecc/c.html" target="_blank" rel="noopener noreferrer">Xinhua <span class="pdb-tag__desc">· wire service · headline and lede only · 03 Dec</span></a>
+          </div>
+        </div>
+        <div class="pdb-sources__group">
+          <p class="pdb-sources__group-label">Primary Source</p>
+          <div class="pdb-sources__tags">
+            <a class="pdb-tag pdb-tag--ps" href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/" target="_blank" rel="noopener noreferrer">NSA <span class="pdb-tag__desc">· official statement · 02 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf" target="_blank" rel="noopener noreferrer">ONCD, NSA, CISA <span class="pdb-tag__desc">· official statement · 02 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Anthropic and OpenAI <span class="pdb-tag__desc">· official statement · 05 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.ncsc.gov.uk/sites/default/files/2026-12/NCSC-statement-on-recent-post-quantum-cryptography-research_1.pdf" target="_blank" rel="noopener noreferrer">NCSC <span class="pdb-tag__desc">· official statement · 01 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener noreferrer">NIST IR 8547 <span class="pdb-tag__desc">· primary document · 27 Oct</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.whitehouse.gov/wp-content/uploads/2026/06/eo-14412.pdf" target="_blank" rel="noopener noreferrer">Executive Order 14412 <span class="pdb-tag__desc">· primary document · search extract · 22 Jun</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://x.com/RepThomasMassie" target="_blank" rel="noopener noreferrer">Rep. Thomas Massie <span class="pdb-tag__desc">· official statement · via X · 05–07 Dec</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://blog.google/security/tracking-cost-of-quantum-factori/" target="_blank" rel="noopener noreferrer">Google <span class="pdb-tag__desc">· primary document · search extract · May 2025</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/" target="_blank" rel="noopener noreferrer">Google Research <span class="pdb-tag__desc">· primary document · 31 Mar</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/" target="_blank" rel="noopener noreferrer">Google <span class="pdb-tag__desc">· official statement · search extract · 25 Mar</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://arxiv.org/html/2512.07737" target="_blank" rel="noopener noreferrer">Google DeepMind <span class="pdb-tag__desc">· primary document · search extract · 11 Mar</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/" target="_blank" rel="noopener noreferrer">Global Risk Institute <span class="pdb-tag__desc">· research or polling organization · search extract · Mar</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.anthropic.com/research/designing-efficient-quantum-circuits" target="_blank" rel="noopener noreferrer">Anthropic <span class="pdb-tag__desc">· primary document · 16 Oct</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noopener noreferrer">Anthropic <span class="pdb-tag__desc">· primary document · search extract · 28 Jul</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://www.ic3.gov/csa/2026/261113.pdf" target="_blank" rel="noopener noreferrer">FBI <span class="pdb-tag__desc">· primary document · FLASH · 13 Nov</span></a>
+            <a class="pdb-tag pdb-tag--ps" href="https://blog.cloudflare.com/tag/post-quantum/" target="_blank" rel="noopener noreferrer">Cloudflare <span class="pdb-tag__desc">· official statement · search extract</span></a>
+          </div>
+        </div>
+        <div class="pdb-gaps">
+          <p class="pdb-gaps__heading">Coverage Gaps This Edition</p>
+          <p class="pdb-gaps__body">CNBC subject article, NBC News, New York Post and Deutsche Welle text: not available. NSA advisory full text: not available; release used. New York Times and Financial Times accounts: not available except through Reuters. Massie post links: account page only. Right-group article text on the research pause: not available.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <footer class="pdb-footer">
+    <p class="pdb-footer__text">The PDB &nbsp;·&nbsp; 09 Dec 2026 &nbsp;·&nbsp; All sources open-access &nbsp;·&nbsp; No paywalls bypassed</p>
+  </footer>
+
+</main>
+</body>
+</html>
